@@ -1,7 +1,7 @@
 {
 
     "meta" : {
-        "label" : "US Census addresses batch geocoding",
+        "label" : "US Census addresses batch geocoding - DEV",
         "author" : "Dataiku (Nicolas GAKRELIDZ)",
         "description":"From an address get lat, lon and US Census levels. This is using a free API from US Census",
         "tags" : ["us census", "gecoding", "API","enrichment"]
