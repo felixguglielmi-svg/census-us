@@ -1,0 +1,20 @@
+{
+  "id": "census-us-dev",
+  "version": "0.6.0",
+  "meta": {
+    "label": "Census USA",
+    "description": "Build the US Census data",
+    "author": "Dataiku (Nicolas GAKRELIDZ)",
+    "icon": "icon-book",
+    "licenseInfo": "Apache Software License",
+    "url": "https://www.dataiku.com/product/plugins/census-us/",
+    "category": "Open Data",
+    "tags": [
+      "Open Data",
+      "Geospatial",
+      "Enrichment",
+      "Data Preparation"
+    ],
+    "supportLevel": "NOT_SUPPORTED"
+  }
+}
