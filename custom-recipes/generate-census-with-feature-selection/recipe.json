@@ -1,7 +1,7 @@
 {
     // Meta data for display purposes
     "meta" : {
-        "label" : "Build US Census with feature selection",
+        "label" : "Build US Census with feature selection -  - DEV",
         "author" : "Dataiku (Nicolas GAKRELIDZ)",
         "description":"Generate US Census regarding an input target. This recipe will perform an univariate feature selection and the most significative fields among +20000 US census estimations fields. Flat files are exported into a managed folder. A report is provided regarding the features selected.",
         "tags" : ["census", "usa", "feature selection","enrichment"]
