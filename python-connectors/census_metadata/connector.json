@@ -17,7 +17,7 @@
         
         
         {
-           "name": "param_census_content",
+           "name": "param_census_content_2",
            "label" : "Census content:",
            "type": "SELECT",
            "mandatory" : true,
